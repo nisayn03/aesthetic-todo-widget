@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Aesthetic To-Do</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="widget">
+
+    <div class="top-bar">
+        <button id="themeToggle">☾</button>
+    </div>
+
+    <h2>To-Do</h2>
+
+    <select id="categorySelect">
+        <option>Personal</option>
+        <option>Study</option>
+        <option>Work</option>
+        <option>Ideas</option>
+    </select>
+
+    <select id="prioritySelect">
+        <option value="low">Low Priority</option>
+        <option value="medium">Medium Priority</option>
+        <option value="high">High Priority</option>
+    </select>
+
+    <input type="date" id="dueDate">
+
+    <div class="input-group">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Add a task..."
+        >
+
+        <button onclick="addTask()">+</button>
+
+    </div>
+
+    <div
+        class="tasks-container"
+        id="taskList"
+    ></div>
+
+</div>
+
+<script src="renderer.js"></script>
+
+</body>
+</html>
